@@ -9,11 +9,11 @@ Auteure : Imane Boujaj, Master BDSI, FSDM Fès (USMBA)
 |---|---|
 | Notebook | [`notebook/mm_ctr_notebook.ipynb`](notebook/mm_ctr_notebook.ipynb) |
 
-**Sommaire :** résumé en une minute · le problème · les données · la méthode (schéma général, modèle A, modèle B) · les changements un par un · résultats · ce qui était fourni et ce que j'ai fait · règles du challenge · limites · reproduire · licence.
+**Sommaire :** résumé · le problème · les données · la méthode (schéma général, modèle A, modèle B) · les changements un par un · résultats · ce qui était fourni et ce que j'ai fait · règles du challenge · limites · reproduire · licence.
 
 ---
 
-## Résumé en une minute
+## Résumé
 
 Sur une application de micro-vidéos, on propose une vidéo à un utilisateur et on veut prédire la **probabilité qu'il clique**. Pour cela :
 
