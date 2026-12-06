@@ -7,8 +7,6 @@ Auteure : Imane Boujaj, Master BDSI, FSDM Fès (USMBA)
 
 | | |
 |---|---|
-| Vidéo de présentation | *(à ajouter : lien)* |
-| Résumé graphique | *(à ajouter : lien)* |
 | Notebook | [`notebook/mm_ctr_notebook.ipynb`](notebook/mm_ctr_notebook.ipynb) |
 
 **Sommaire :** résumé en une minute · le problème · les données · la méthode (schéma général, modèle A, modèle B) · les changements un par un · résultats · ce qui était fourni et ce que j'ai fait · règles du challenge · limites · reproduire · licence.
