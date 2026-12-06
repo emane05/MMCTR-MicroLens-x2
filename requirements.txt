@@ -1,0 +1,7 @@
+torch
+numpy
+pandas
+pyarrow
+scikit-learn
+sentence-transformers
+modelscope
